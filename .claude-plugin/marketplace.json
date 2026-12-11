@@ -1,0 +1,12 @@
+{
+  "name": "prompt-master",
+  "owner": { "name": "Evan Michel" },
+  "plugins": [
+    {
+      "name": "prompt-master",
+      "source": "./",
+      "description": "Rewrites your rough prompt into a clearer one in the prompt box, in one click",
+      "version": "0.1.0"
+    }
+  ]
+}

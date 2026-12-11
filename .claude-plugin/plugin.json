@@ -1,0 +1,6 @@
+{
+  "name": "prompt-master",
+  "version": "0.1.0",
+  "description": "Rewrites your rough prompt into a clearer one in the prompt box, in one click",
+  "types": "./types/index.d.ts"
+}
